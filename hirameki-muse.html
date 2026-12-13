@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light">
   <title>ひらめき画像メーカーの使い方（Muse版） — KIRARA MUSE</title>
-  <meta name="description" content="きららMuse ひらめき画像メーカーの指示ファイル（ZIP）を、MetaのAI「Muse」に読み込んで使う方法。">
+  <meta name="description" content="LINEで届いたZipをMuseに共有して相談し、ChatGPTで参考画像を作る方法。">
   <link rel="stylesheet" href="css/style.css">
   <style>
     .legal { max-width: 760px; margin: 0 auto 72px; line-height: 2; }
@@ -52,25 +52,45 @@
     <div class="section">
       <div class="legal">
 
-<p class="note">ChatGPT版の「きららMuse ひらめき画像メーカー」は、現在ご利用いただけません。準備が整うまでのあいだ、Meta社のAI「Muse」に指示ファイルを読み込んで、同じように相談できます。</p>
+<p class="note">ChatGPTの「GPTs」で使っていた「きららMuse ひらめき画像メーカー」は、使い方が変わりました。<br><strong>相談は Muse（ミューズ）</strong>で、<strong>画像の生成は ChatGPT の標準機能</strong>で行います。相談の進め方は、これまでと同じです。</p>
 
-<h2>1. 指示ファイルをダウンロードする</h2>
-<p><a class="btn-cta-large" href="downloads/kirara-muse-hirameki-2.0.0.zip" download>指示ファイル（ZIP・約31KB）をダウンロード</a></p>
-<p>中身は文章ファイル（.md）と設定（.json）、アイコン（.svg）だけです。プログラムは入っていません。</p>
-
-<h2>2. Muse に読み込ませる</h2>
+<h2>1. Muse を用意する</h2>
 <ol>
-  <li>Meta社のAI「Muse」を開きます。</li>
-  <li>ダウンロードしたZIPファイルを添付し、「このファイルの指示に従って、ひらめき画像メーカーとして相談にのってください」と送ります。ZIPを添付できない場合は、ZIPを展開し、<code>skills/hirameki-image-maker/SKILL.md</code> を添付してください。</li>
-  <li>子どもの体験やテーマ、学年を書いて相談します。例：「教室で、川で魚を見つけた体験を絵にする構図を考えて」</li>
+  <li>スマホの App Store（iPhone）または Google Play（Android）で「Muse」を検索し、インストールします。パソコンの方は、ブラウザで muse.ai を開きます。</li>
+  <li>画面の案内に沿って、<strong>ご自分のアカウント</strong>を作ります。会社などの共有アカウントでは使わないでください。</li>
+  <li>設定 ＞ データコントロール を開き、会話を学習（AIの開発）に使う設定を<strong>オフ</strong>にします。</li>
 </ol>
-<p>指示ファイルには「ChatGPT」と書かれた箇所があります。Muse で使うときは「Muse」と読み替えてください。画像の生成ができるかどうか、何回できるかは、Muse の機能と提供状況によります。</p>
 
-<h2>3. ご注意</h2>
+<h2>2. LINEで届いたZipを Muse に共有する</h2>
+<p>ひらめき画像メーカーの「取扱説明書」にあたるZipファイル（<code>kirara-muse-plugin-2.0.0.zip</code>）は、LINEでお送りしています。ダウンロードや解凍（Zipを開くこと）は不要です。</p>
+<ol>
+  <li>LINEのトーク画面で、届いているZipファイルをタップします。</li>
+  <li><strong>転送</strong> ＞ <strong>他のアプリで共有</strong> を選びます。</li>
+  <li>共有先の一覧から <strong>Muse</strong> を選びます。</li>
+  <li>Museのチャットに、Zipが添付されたことを確認します。</li>
+</ol>
+
+<h2>3. 指示文を送って相談する</h2>
+<ol>
+  <li>Zipが添付されたチャットで、次の文を送ります。<br><code>このファイルの通り、ひらめき画像メーカーとして相談にのってください</code></li>
+  <li>続けて、①学年・テーマ、②子どもの体験や気持ち、③描きたいもの を伝えます。短くても大丈夫です。足りないところは、Museが質問してくれます。<br>例：「小学2年生、テーマは自然の不思議。雨上がりの庭の葉っぱがキラキラしていて、その中に小さな虹があった」</li>
+  <li>「作品の核（一番伝えたいこと）」「ラフ案3つ」「完成プロンプト」が返ってきます。</li>
+</ol>
+<p>新しい相談を始めるときは、もう一度Zipを共有して、指示文を送ってください。</p>
+
+<h2>4. ChatGPT で画像を作る</h2>
+<ol>
+  <li>Museが作った完成プロンプトをコピーします。</li>
+  <li>ChatGPTを開き、入力欄に貼り付けて送信します。ChatGPTの標準の画像生成で、参考画像が作られます。</li>
+  <li>できた画像をMuseのチャットに送ると、「守る部分」と「変える部分」を分けた改善案が返ってきます。</li>
+</ol>
+
+<h2>ご注意</h2>
 <ul>
-  <li>Muse での会話や画像は、Meta社のサービスの中で処理されます。きららMuseには送られません。取り扱いには Meta社の利用規約とプライバシーポリシーが適用されます。</li>
-  <li>Muse を使えるかどうか（年齢などの条件）は、Meta社の規約に従ってください。</li>
-  <li>13歳未満のお子さまの作品支援に使う場合は、保護者・教員・指導者など成人の方が操作してください。お子さまの写真など、個人を特定できる画像をアップロードする場合は、保護者の方が必要性を判断してください。</li>
+  <li>13歳未満のお子さまの作品支援に使う場合は、保護者・教員・指導者など成人の方が操作してください。13〜18歳の方は、保護者または管理者の同意のもとで利用してください。</li>
+  <li>Museでの会話は Meta社、ChatGPTでの会話と画像は OpenAI のサービスの中で処理されます。きららMuseには送られません。</li>
+  <li>ChatGPTの無料プランでは、画像生成の回数に上限があります。</li>
+  <li>AIで作った画像は参考画像です。コンクールに応募する作品は、子ども本人が手で描きます。</li>
 </ul>
 
 <h2>お問い合わせ</h2>
